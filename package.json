@@ -19,6 +19,9 @@
   },
   "homepage": "https://github.com/nathann369/backend-express-app#readme",
   "dependencies": {
-    "express": "^5.1.0"
+    "cors": "^2.8.5",
+    "dotenv": "^17.2.3",
+    "express": "^5.1.0",
+    "mongodb": "^6.20.0"
   }
 }

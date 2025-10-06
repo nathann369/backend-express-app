@@ -1,4 +1,5 @@
 require("dotenv").config();
+app.use(cors());
 const express = require("express");
 const { MongoClient } = require("mongodb");
 const cors = require("cors");
